@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Surprise!</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <style>
+    body {
+       background: linear-gradient(135deg, #87cefa /* sky blue */, #ffc0cb /* pink */, #ffffff /* white */);
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: background 1s;
+    }
+    .hidden { display: none; }
+    .enter-btn {
+      padding: 20px 50px;
+      font-size: 1.4em;
+      background: #ff6f61;
+      color: #fff;
+      border: none;
+      border-radius: 28px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.16);
+      cursor: pointer;
+      transition: background 0.3s;
+      letter-spacing: 2px;
+      margin-bottom: 30px;
+    }
+    .enter-btn:hover { background: #ea4c89; }
+    .birthday-content {
+      animation: fadeIn 1.2s;
+      text-align: center;
+      color: #364f6b;
+    }
+    .photo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 5px solid #feee7d;
+      object-fit: cover;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 30px rgba(252,202,70,0.2);
+    }
+    .wish {
+      font-size: 2em;
+      font-weight: bold;
+      margin: 20px 0 14px 0;
+      color: #ff6f61;
+    }
+    .quote {
+      font-size: 1.3em;
+      background: #f9f871;
+      color: #938045;
+      padding: 18px 22px;
+      border-radius: 12px;
+      box-shadow: 0 4px 30px rgba(255,216,88,0.12);
+      margin: 0 auto;
+      width: max-content;
+      line-height: 1.6;
+      animation: slideIn 1.2s;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.92);}
+      to   { opacity: 1; transform: scale(1);}
+    }
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(30px);}
+      to   { opacity: 1; transform: translateY(0);}
+    }
+    .enter-btn {
+  padding: 20px 50px;
+  font-size: 1.4em;
+  background: #ff6f61;
+  color: #fff;
+  border: none;
+  border-radius: 0; /* sharp square corners */
+  box-shadow: 0 6px 0 #d54a44, 0 6px 15px rgba(0,0,0,0.3); /* 3D shadow effect */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.enter-btn:hover {
+  background: #ea4c89;
+  box-shadow: 0 2px 0 #d54a44, 0 2px 8px rgba(0,0,0,0.4);
+  transform: translateY(4px);
+}
+.photo {
+  width: 300px;
+  height: 350px;
+  border-radius: 12px; /* rounded square */
+  object-fit: cover;
+  margin-bottom: 25px;
+  border: 5px solid #feee7d;
+  box-shadow:
+    0 4px 15px rgba(0, 0, 0, 0.3),  /* main shadow */
+    0 12px 20px rgba(252, 202, 70, 0.4); /* colored glow shadow */
+
+  transform: perspective(600px) rotateX(5deg) rotateY(8deg);
+  transition: transform 0.3s ease;
+}
+
+.photo:hover {
+  transform: perspective(600px) rotateX(0deg) rotateY(0deg) translateY(-10px);
+  box-shadow:
+    0 8px 30px rgba(0, 0, 0, 0.5),
+    0 18px 35px rgba(252, 202, 70, 0.6);
+}
+
+
+
+
+
+
+  </style>
+</head>
+<body>
+  <button class="enter-btn" id="enterBtn">Enter Birthday Surprise</button>
+
+  <div class="birthday-content hidden" id="surpriseContent">
+    <img src="yeshwitha.jpg" alt="Friend Birthday" class="photo"/>
+    
+    
+
+    <div class="wish">Happy Birthday, Dear Friend!</div>
+     <div class="wish">yeshu 🥰🥳</div>
+
+    <div class="quote">
+      "Count your life by smiles, not tears.<br>
+       Count your age by friends, not years.<br>
+      <strong>Wishing you a day filled with <br>
+        love, laughter, and endless surprises!</strong>"
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('enterBtn').onclick = function() {
+      this.style.display = "none";
+      document.getElementById('surpriseContent').classList.remove('hidden');
+      document.body.style.background = "linear-gradient(127deg, #43e97b 0%, #38f9d7 100%)";
+    };
+  </script>
+</body>
+</html>
